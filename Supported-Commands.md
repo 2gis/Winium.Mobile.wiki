@@ -149,7 +149,9 @@ element.send_keys(text+Keys.ENTER)
 #### GetElementAttribute
 GET	/session/:sessionId/element/:id/attribute/:name	Get the value of an element's attribute.
 
-> Added in v 0.1.5414.18473
+> First introduced in v 0.1.5414.18473
+
+> Returns scalar and string attributes as plain string, returns non-scalar attributes (e.g., `List<>`, `Dictionary<>`, etc.) serialized as JSON string.
 
 ```py
 element.get_attribute(attribute_name)
