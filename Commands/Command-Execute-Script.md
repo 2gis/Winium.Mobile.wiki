@@ -14,7 +14,19 @@ self.driver.execute_script("mobile: search")
 
 ### Use Automation.Peers.PatternInterface on element
 Script starting with "automation:" prefix supports following commands:
-* `invoke` - send a request to activate a control and initiate invoke action
+* `invoke` - send a request to activate a control and initiate invoke action. Script argument:
+ * `element` - WebElement on wich attribute will be set
+* `scroll` - send a request to activate a control and initiate scroll action. Script arguments:
+ * `element` - WebElement on wich attribute will be set
+ * `scroll info` - dictionary in format:
+  * 'v' or 'vertical' key for set vertically scroll amount. Supported value:
+   * 'largeDecrement' -  equivalent to PageUp or clicking on a blank part of a scrollbar
+   * 'largeIncrement' -  equivalent to a PageDown or clicking on the track of a scrollbar component
+   * 'NoAmount' -  specifies that scrolling should not be performed (is default value)
+   * 'SmallDecrement' -  equivalent to pressing an arrow key or clicking the arrow button on a scrollbar
+   * 'SmallIncrement' -  equivalent to pressing an arrow key or clicking the arrow button on a scrollbar
+  * 'h' or 'horizontal' key for set vertically scroll amount. Supported value such as for 'v' key.
+  * 'count' key for set number of repeats (default value = 1)
 
 Examples
 ```python
