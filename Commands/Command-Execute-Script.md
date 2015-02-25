@@ -18,20 +18,15 @@ Script starting with "automation:" prefix supports following commands:
  * `element` - WebElement on wich attribute will be set
 * `scroll` - send a request to activate a control and initiate scroll action. Script arguments:
  * `element` - WebElement on wich attribute will be set
- * `scroll info` - dictionary in format:
-  * 'v' or 'vertical' key for set vertically scroll amount. Supported value:
-   * 'largeDecrement' -  equivalent to PageUp or clicking on a blank part of a scrollbar
-   * 'largeIncrement' -  equivalent to a PageDown or clicking on the track of a scrollbar component
-   * 'NoAmount' -  specifies that scrolling should not be performed (is default value)
-   * 'SmallDecrement' -  equivalent to pressing an arrow key or clicking the arrow button on a scrollbar
-   * 'SmallIncrement' -  equivalent to pressing an arrow key or clicking the arrow button on a scrollbar
-  * 'h' or 'horizontal' key for set vertically scroll amount. Supported value such as for 'v' key.
-  * 'count' key for set number of repeats (default value = 1)
+ * `scroll info` - dictionary. Supported keys: 'v' or 'vertical' key for set vertically scroll amount; 'h' or 'horizontal' key for set vertically scroll amount; 'count' key for set number of repeats (default value = 1). Supported value for 'v'/'h' keys: 'largeDecrement' equivalent to PageUp or clicking on a blank part of a scrollbar; 'largeIncrement' -  equivalent to a PageDown or clicking on the track of a scrollbar component; 'NoAmount' -  specifies that scrolling should not be performed (is default value); 'smallDecrement' -  equivalent to pressing an arrow key or clicking the arrow button on a scrollbar; 'smallIncrement' -  equivalent to pressing an arrow key or clicking the arrow button on a scrollbar
 
 Examples
 ```python
 app_bar_button = self.driver.find_element_by_id("GoAppBarButton")
 self.driver.execute_script("automation: invoke", app_bar_button)
+
+list_box = self.driver.find_element_by_id("ListBox")
+self.driver.execute_script("automation: scroll", list_box, {"v": "smallIncrement", "count": 10})
 ```
 
 ### Set property on element
