@@ -26,7 +26,8 @@ app_bar_button = self.driver.find_element_by_id("GoAppBarButton")
 self.driver.execute_script("automation: invoke", app_bar_button)
 
 list_box = self.driver.find_element_by_id("ListBox")
-self.driver.execute_script("automation: scroll", list_box, {"v": "smallIncrement", "count": 10})
+scroll_info = {"v": "smallIncrement", "count": 10}
+self.driver.execute_script("automation: scroll", list_box, scroll_info)
 ```
 
 ### Set property on element
