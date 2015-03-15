@@ -1,5 +1,17 @@
-Selenium Driver for automated testing of Windows Phone Silverlight 8.1 applications.
+<p align="center">
+<img src="https://raw.githubusercontent.com/2gis/Winium.StoreApps/assets/winium.png" alt="Winium.StoreApps is Selenium Remote WebDriver implementation for automated testing of Windows Store apps">
+</p>
 
-Currently it implements only limited subset of WebDriver JSON Wire Protocol and supports testing only via an emulator.
+Winium.StoreApps is an open source test automation tool for Windows Store apps, tested on emulators (currently it supports only testing of Windows Phone apps).
 
-For list of supported commands see [[Supported Commands]]
+- For quick start and test samples see [[Test Samples]]
+- For list of supported commands see [[Supported Commands]]
+
+---
+
+**Help us to improve project's wiki:**
+
+- [ ] test samples for common languages
+- [ ] quick start guide on how to run tests using CI (Jenkins, TeamCity, etc.)  
+- [ ] project structure and ""how it works"" article for contributors
+

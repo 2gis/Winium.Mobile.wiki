@@ -1,5 +1,3 @@
-Capabilities
-------------
 ### Table of Contents ###
 - [app](#app)
 - [files](#files)
