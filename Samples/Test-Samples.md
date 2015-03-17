@@ -39,37 +39,34 @@ if __name__ == '__main__':
 C#
 ==
 ```c#
-namespace NamespaceName
+using System;
+using NUnit.Framework;
+using OpenQA.Selenium.Remote;
+
+[TestFixture]
+public class TestMainPage
 {
-    using System;
-    using NUnit.Framework;
-    using OpenQA.Selenium.Remote;
+    public RemoteWebDriver Driver { get; set; }
 
-    [TestFixture]
-    public class TestMainPage
+    [SetUp]
+    public void SetUp()
     {
-        public RemoteWebDriver Driver { get; set; }
+        var dc = new DesiredCapabilities();
+        dc.SetCapability("app", "C:\\YorAppUnderTest.appx");
+        this.Driver = new RemoteWebDriver(new Uri("http://localhost:9999"), dc);
+    }
 
-        [SetUp]
-        public void SetUp()
-        {
-            var dc = new DesiredCapabilities();
-            dc.SetCapability("app", "C:\\YorAppUnderTest.appx");
-            this.Driver = new RemoteWebDriver(new Uri("http://localhost:9999"), dc);
-        }
+    [Test]
+    public void TestButtonTapShouldSetTextboxContent()
+    {
+        this.Driver.FindElementById("SetButton").Click();
+        Assert.IsTrue("CARAMBA" == this.Driver.FindElementById("MyTextBox").Text);
+    }
 
-        [Test]
-        public void TestButtonTapShouldSetTextboxContent()
-        {
-            this.Driver.FindElementById("SetButton").Click();
-            Assert.IsTrue("CARAMBA" == this.Driver.FindElementById("MyTextBox").Text);
-        }
-
-        [TearDown]
-        public void TearDown()
-        {
-            this.Driver.Quit();
-        }
+    [TearDown]
+    public void TearDown()
+    {
+        this.Driver.Quit();
     }
 }
 ```
