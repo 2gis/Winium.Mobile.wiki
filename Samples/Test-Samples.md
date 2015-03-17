@@ -23,8 +23,7 @@ class TestMainPage(unittest.TestCase):
                              desired_capabilities=self.desired_capabilities)
 
     def test_button_tap_should_set_textbox_content(self):
-        element = self.driver.find_element_by_id('SetButton')
-        element.click()
+        self.driver.find_element_by_id('SetButton').click()
         assert 'CARAMBA' == self.driver.find_element_by_id('MyTextBox').text
 
     def tearDown(self):
