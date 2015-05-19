@@ -81,6 +81,6 @@ When you run tests driver fails to start emulator because one is already started
 </LANGUAGE>
 ```
 
-#### Step 3. Restart your machine
+#### Step 4. Restart your machine
 
 Now both driver and Visual Studio should be able to use same emulator instance.
