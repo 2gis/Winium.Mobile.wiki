@@ -4,6 +4,8 @@ Windows Phone Emulator can not start due to incorrect switch configuration.
 ## Symptoms
 Following error messages are displayed:
 
+[[/Assets/troubleshooting-switch-or-connection-error.png]]
+
 - Attempting to modify switch settings
  > Windows Phone Emulator is changing the settings of the Internal Switch so that your Emulator can function.
  
