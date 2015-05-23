@@ -14,7 +14,7 @@
 **CI**
 - [[How To Run Tests On CI]]
 
-**[[Troubleshooting]]**
+**[[Troubleshooting Index]]**
 
 **Technical**
 
