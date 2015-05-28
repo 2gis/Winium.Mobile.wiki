@@ -5,11 +5,15 @@ Supported scripts
 Script starting with "mobile:" prefix supports following commands:
 * `start` - simulate pressing Start/Windows hardware button
 * `search` - simulate pressing Search hardware button
+* `OnScreenKeyboard.Enable` - show on-screen keyboard
+* `OnScreenKeyboard.Disable` - hide on-screen keyboard
 
 Examples
 ```python
 self.driver.execute_script("mobile: start")
 self.driver.execute_script("mobile: search")
+self.driver.execute_script("mobile: OnScreenKeyboard.Disable")
+self.driver.execute_script("mobile: OnScreenKeyboard.Enable")
 ```
 
 ### Use Automation.Peers.PatternInterface on element
@@ -27,8 +31,13 @@ Script starting with "automation:" prefix supports following commands:
  * `element` - WebElement on wich attribute will be set
  * `scroll info` - dictionary. Supported keys: 'v' or 'vertical' key for set vertically scroll amount; 'h' or 'horizontal' key for set vertically scroll amount; 'count' key for set number of repeats (default value = 1). Supported value for 'v'/'h' keys: 'largeDecrement' equivalent to PageUp or clicking on a blank part of a scrollbar; 'largeIncrement' -  equivalent to a PageDown or clicking on the track of a scrollbar component; 'NoAmount' -  specifies that scrolling should not be performed (is default value); 'smallDecrement' -  equivalent to pressing an arrow key or clicking the arrow button on a scrollbar; 'smallIncrement' -  equivalent to pressing an arrow key or clicking the arrow button on a scrollbar
 
-> `TogglePattern.Toggle`,`TogglePattern.ToggleState` introduced in v1.0.1.
-> In v1.0.1 `invoke` renamed to `InvokePattern.Invoke`, `scroll` renamed to `ScrollPattern.Scroll`.
+* `GetClickablePoint` - get clickable point. Can be used to bypass [bug](https://github.com/2gis/Winium.StoreApps/issues/34) with incorrect click location when app screen is pulled up due to on-screen keyborad being shown. Script arguments:
+ * `element` - WebElement to get clickable point for
+
+> `TogglePattern.Toggle`,`TogglePattern.ToggleState` introduced in v1.0.1. In v1.0.1 `invoke` renamed to `InvokePattern.Invoke`, `scroll` renamed to `ScrollPattern.Scroll`.
+
+> `GetClickablePoint` introduced in v1.1.1.
+
  
 #### Examples
 ```python
@@ -42,6 +51,12 @@ self.driver.execute_script("automation: ScrollPattern.Scroll", list_box, scroll_
 start_state = self.driver.execute_script("automation: TogglePattern.ToggleState", element)
 self.driver.execute_script("automation: TogglePattern.Toggle", element)
 end_state = self.driver.execute_script("automation: TogglePattern.ToggleState", element)
+
+# click element using GetClickablePoint and ActionChains
+suggest = self.driver.find_element_by_class_name('Windows.UI.Xaml.Controls.TextBlock')
+point = self.driver.execute_script('automation: GetClickablePoint', suggest)
+x, y = [float(v) for v in point.split(',')]
+ActionChains(self.driver).move_by_offset(x, y).click().perform()
 ```
 
 ### Set property on element
