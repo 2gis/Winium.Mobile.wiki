@@ -8,6 +8,8 @@ Script starting with "mobile:" prefix supports following commands:
 * `OnScreenKeyboard.Enable` - show on-screen keyboard
 * `OnScreenKeyboard.Disable` - hide on-screen keyboard
 
+> `OnScreenKeyboard.Enable` and `OnScreenKeyboard.Disable` introduced in v1.1.1. 
+
 Examples
 ```python
 self.driver.execute_script("mobile: start")
