@@ -2,7 +2,12 @@
 
 Here is an example code on how to automate a datepicker by using the rollers.
 
+Having a XAML something like:
 
+     <DatePicker Date="{Binding SelectedDate, Mode=TwoWay}" AutomationProperties.AutomationId="MyDateControl" />
+
+
+We can write a generic method to input a desired date in the DatePicker:
 
     public void InputDate(DateTime date)
     {
