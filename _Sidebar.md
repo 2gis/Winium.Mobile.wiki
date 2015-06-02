@@ -10,7 +10,7 @@
 **Writing tests**
 - [[Test Samples]]
 - [[Using TouchActions in C#]]
-- [[Datepicke automation sample]]
+- [[DatePicker automation sample]]
 
 **CI**
 - [[How To Run Tests On CI]]
