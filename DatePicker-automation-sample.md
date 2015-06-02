@@ -85,3 +85,9 @@ We can write a generic method to input a desired date in the DatePicker:
             IJavaScriptExecutor js = driver as IJavaScriptExecutor;
             js.ExecuteScript("automation: InvokePattern.Invoke", appBarButton);
         }
+
+        private void DateTap(int x, int y, Actions touches)
+        {
+            touches.MoveByOffset(x, y).Click().Perform();
+            Thread.Sleep(300);
+        }
