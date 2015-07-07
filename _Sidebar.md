@@ -20,3 +20,4 @@
 **Technical**
 
 - [[How It Works]]
+- [[Images and Disk Usage]]
