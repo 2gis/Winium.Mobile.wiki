@@ -2,7 +2,7 @@
 - [app](#app)
 - [files](#files)
 - [deviceName](#devicename)
-- [innerPort](#innerport)
+- ~~[innerPort](#innerport)~~ (Deprecated in v1.3.0)
 - [launchTimeout](#launchtimeout)
 - [launchDelay](#launchdelay)
 - [platformName](#platformname)
@@ -30,7 +30,11 @@ e.g., `Emulator 8.1 WVGA 4 inch 512MB`
 
 ***
 
-#### innerPort ####
+#### ~~innerPort~~ ####
+> Depricated in v1.3.0 as part of [#39](https://github.com/2gis/Winium.StoreApps/issues/39). Starting form v1.3.0 the `innerPort` is set dynamically to ease parallel testing.
+
+In versions below v1.3.0:
+
 Inner driver port used to communicate between OuterDriver and InnerDrive (injected into Windows Phone app). Note: Required only if non-default port was specified in tested app in `AutomationServer.Instance.InitializeAndStart` call.
 
 e.g., `9998` (default)
