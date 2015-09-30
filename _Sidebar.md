@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[Presentations, Talks, Demos](https://github.com/2gis/Winium/wiki/Presentations)**
+
 **Usage**
 - [[Capabilities]]
 - [[Supported Commands]]
