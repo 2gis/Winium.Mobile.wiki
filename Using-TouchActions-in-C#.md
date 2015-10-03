@@ -5,4 +5,4 @@ If you want to use `TouchActions` in your tests, then you would need to use cust
 ```
 this.driver = new WpDriver(new Uri("http://localhost:9999"), capabillities);
 ```
-For `WpDriver` implementation see [WpDriver](https://github.com/2gis/Winium.StoreApps/Winium/TestApp.Test/Samples/WpDriver.cs). Full C# example can be found [here](https://github.com/2gis/Winium.StoreApps/Winium/TestApp.Test/Samples)
+For `WpDriver` implementation see [WpDriver](https://github.com/2gis/Winium.StoreApps/blob/master/Winium/TestApp.Test/Samples/WpDriver.cs). Full C# example can be found [here](https://github.com/2gis/Winium.StoreApps/blob/master/Winium/TestApp.Test/Samples)
