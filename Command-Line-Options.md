@@ -15,3 +15,11 @@ Log verbosely. Increases logging level to DEBUG.
 
 ##### --log-path=FILE
 Write log to specified file instead of `stdout`, increases log level to INFO. *Default* is empty (logging to `stdout`).
+***
+
+##### --bound-device-name=DEVICE_NAME
+Strict name of emulator to bind with driver. Driver will be able to start sessions only on this device, if  session will specify `deviceName` that is not a substring of bound device name, then an error will occur. Use this option to run tests in parallel on different driver-emulator pairs connected to Selenium Grid on same host.
+***
+
+##### --nodeconfig=FILE
+Configuration JSON file to register driver with Selenium Grid.
