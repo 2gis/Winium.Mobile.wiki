@@ -15,6 +15,7 @@
 - [[DatePicker automation sample]]
 
 **CI**
+- [[Running tests in parallel]]
 - [[How To Run Tests On CI]]
 
 **[[Troubleshooting Index]]**
