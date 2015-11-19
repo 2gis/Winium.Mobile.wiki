@@ -5,6 +5,7 @@
 - [launchTimeout](#launchtimeout)
 - [launchDelay](#launchdelay)
 - [platformName](#platformname)
+- [autoLaunch](#autolaunch)
 - [debugConnectToRunningApp](#debugconnecttorunningapp)
 - ~~[innerPort](#innerport)~~ (Deprecated in v1.3.0)
 
@@ -57,6 +58,7 @@ If `true` (default), then application will be launch after deployment automatica
 e.g., `true` (default) or `false`
 
 ***
+
 #### debugConnectToRunningApp ####
 If `true`, then application deployment steps are skipped. Driver assumes that emulator (specified by `deviceName`) is already running. `app` capability should be set, as `ProductId` will be read from app manifest inside app package. This `ProductId` will used to locate and launch app on device. If `AutoLaunch` is set to `true`, then app will be launched, regardless of `debugConnectToRunningApp` or app already being launched, this might have side effects.
 
