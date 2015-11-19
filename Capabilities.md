@@ -51,8 +51,14 @@ e.g., `WindowsPhone`
 
 ***
 
+#### autoLaunch ####
+If `true` (default), then application will be launch after deployment automatically as part of `NewSession`. If `false`, then application will not be started automatically and should be started from tests using `LaunchApp` command from Appium bindings or using `ExecuteScript` command with `mobile: App.Open` value.
+
+e.g., `true` (default) or `false`
+
+***
 #### debugConnectToRunningApp ####
-If `true`, then application deployment and launching steps are skipped. Driver assumes that emulator (specified by `deviceName`) is already running and application is launched.
+If `true`, then application deployment steps are skipped. Driver assumes that emulator (specified by `deviceName`) is already running. `app` capability should be set, as `ProductId` will be read from app manifest inside app package. This `ProductId` will used to locate and launch app on device. If `AutoLaunch` is set to `true`, then app will be launched, regardless of `debugConnectToRunningApp` or app already being launched, this might have side effects.
 
 e.g., `true` or `false`
 
