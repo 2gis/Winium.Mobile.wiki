@@ -149,9 +149,11 @@ element.send_keys(text+Keys.ENTER)
 #### GetElementAttribute
 GET	/session/:sessionId/element/:id/attribute/:name	Get the value of an element's attribute.
 
-> First introduced in v 0.1.5414.18473
+First tries to access `AutomationProperties`. If no automation property with such name exists, then tries to access public property. Nested public property can be accessed using dot syntax, e.g., for "Background.Opacity".
 
-> Returns scalar and string attributes as plain string, returns non-scalar attributes (e.g., `List<>`, `Dictionary<>`, etc.) serialized as JSON string.
+> List of automation properties can found on [MSDN](https://msdn.microsoft.com/en-us/library/system.windows.automation.automationproperties(v=vs.110).aspx). When accessing AutomationProperties, property name should be specified with `Property` post-fix, e.g. `AutomationIdProperty`.
+
+Returns scalar and string attributes as plain string, returns non-scalar attributes (e.g., `List<>`, `Dictionary<>`, etc.) serialized as JSON string.
 
 ```py
 element.get_attribute(attribute_name)
