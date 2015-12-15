@@ -23,3 +23,7 @@ Strict name of emulator to bind with driver. Driver will be able to start sessio
 
 ##### --nodeconfig=FILE
 Configuration JSON file to register driver with Selenium Grid.
+***
+
+##### --ping-timeout=TIMEOUT
+Timeout for each ping request send by driver to `InnerServer`. Can be overridden by desired capability [`pingTimeout`](https://github.com/2gis/Winium.StoreApps/wiki/Capabilities#pingtimeout). Increase it if you experience `Could not connect to the InnerServer` and sure that `InnerServer` has started successfully
