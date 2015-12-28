@@ -149,9 +149,24 @@ element.send_keys(text+Keys.ENTER)
 #### GetElementAttribute
 GET	/session/:sessionId/element/:id/attribute/:name	Get the value of an element's attribute.
 
-_In v1.5.0:_
+_After v1.5.0:_
 
-**SUBJECT TO CHANGE IN NEXT RELEASE**
+First tries to access `AutomationProperties`.
+If no automation property with such name exists, then (if allowed) tries to access dependency property
+If no dependency with such name exists, then (if allowed) tries to access public CLR property. Nested public property can be accessed using dot syntax, e.g., for "Background.Opacity".
+
+Access level is controlled by [`commandSettings.elementAttributeSettings.accessModifier`](https://github.com/2gis/Winium.StoreApps/wiki/Capabilities#commandsettingselementattributesettingsaccessmodifier) capability.
+
+Enums serialization strategy is controlled by [`commandSettings.elementAttributeSettings.enumAsString`](https://github.com/2gis/Winium.StoreApps/wiki/Capabilities#commandsettingselementattributesettingsenumasstring) capability.
+
+To access Automation Properties the name of property, examples:
+- `AutomationProperties.AutomationId`
+- `AutomationProperties.Name`
+
+To access Dependency Properties the name of the property, examples:
+- `IsReadOnly`
+
+_In v1.5.0:_
 
 First tries to access `AutomationProperties`. If no automation property with such name exists, then tries to access public property. Nested public property can be accessed using dot syntax, e.g., for "Background.Opacity".
 
