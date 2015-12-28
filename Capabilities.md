@@ -10,6 +10,7 @@
 - [debugConnectToRunningApp](#debugconnecttorunningapp)
 - [noFallback](#nofallback)
 - [pingTimeout](#pingtimeout)
+- [commandSettings](#commandsettings)
 - ~~[innerPort](#innerport)~~ (Deprecated in v1.3.0)
 
 #### app ####
@@ -91,6 +92,22 @@ In most cases `--ping-timeout` option should be preferred, as timeout is related
 e.g., `2500` (default)
 
 ***
+
+#### commandSettings ####
+Object with settings for commands.
+
+##### `commandSettings.elementAttributeSettings.enumAsString` #####
+If `true`, then enums are serialized using name, i.e. `.ToString("G")`. If `false` (default), then then enums are serialized using value, i.e. `.ToString("D")`.
+
+##### `commandSettings.elementAttributeSettings.accessModifier` #####
+One of
+- `AutomationProperties` - limit attribute access to automation properties only,
+- `DependencyProperties` - limit attribute access to automation properties and dependency properties only,
+- `ClrProperties` (default) - do not limit attribute access (allow automation, dependency and CLR properties),
+
+
+***
+
 
 ### Depricated
 
