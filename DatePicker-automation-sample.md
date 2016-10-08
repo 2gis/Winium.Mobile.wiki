@@ -3,12 +3,12 @@
 Here is an example code on how to automate a datepicker by using the rollers.
 
 Having a XAML something like:
-
+```xaml
      <DatePicker Date="{Binding SelectedDate, Mode=TwoWay}" AutomationProperties.AutomationId="MyDateControl" />
-
+```
 
 We can write a generic method to input a desired date in the DatePicker:
-
+```cs
     public void InputDate(DateTime date)
     {
        var datepicker = driver.FindElementById("MyDateControl");
@@ -80,14 +80,15 @@ We can write a generic method to input a desired date in the DatePicker:
     }
 
 
-        private void TapAppBar(IWebElement appBarButton)
-        {
-            IJavaScriptExecutor js = driver as IJavaScriptExecutor;
-            js.ExecuteScript("automation: InvokePattern.Invoke", appBarButton);
-        }
+    private void TapAppBar(IWebElement appBarButton)
+    {
+        IJavaScriptExecutor js = driver as IJavaScriptExecutor;
+        js.ExecuteScript("automation: InvokePattern.Invoke", appBarButton);
+    }
 
-        private void DateTap(int x, int y, Actions touches)
-        {
-            touches.MoveByOffset(x, y).Click().Perform();
-            Thread.Sleep(300);
-        }
+    private void DateTap(int x, int y, Actions touches)
+    {
+        touches.MoveByOffset(x, y).Click().Perform();
+        Thread.Sleep(300);
+    }
+```
