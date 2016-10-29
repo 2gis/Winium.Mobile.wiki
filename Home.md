@@ -2,7 +2,7 @@
 <img src="https://raw.githubusercontent.com/2gis/Winium.StoreApps/assets/winium.png" alt="Winium.StoreApps is Selenium Remote WebDriver implementation for automated testing of Windows Store apps">
 </p>
 
-Please note that the Wiki is in a process of updating after Winium.StoreApps and winphonedriver merge. This wiki was originally written for Winium.StoreApps, so if you are using Silverlight automation, not all of the commands listed here might be supported.
+> **Please note** that the Wiki is in a process of updating after Winium.StoreApps and winphonedriver merge. This wiki was originally written for Winium.StoreApps, so if you are using Silverlight automation, not all of the commands listed here might be supported.
 
 Winium.Mobile is an open source test automation tool for Windows StoreApps and Silverlight apps, tested on emulators (currently it supports only testing of Windows Phone apps).
 
