@@ -96,6 +96,8 @@ e.g., `2500` (default)
 #### commandSettings ####
 Object with settings for commands.
 
+StoreApps only:
+
 ##### `commandSettings.elementAttributeSettings.enumAsString` #####
 If `true`, then enums are serialized using name, i.e. `.ToString("G")`. If `false` (default), then then enums are serialized using value, i.e. `.ToString("D")`.
 
